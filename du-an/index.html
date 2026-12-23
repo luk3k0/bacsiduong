@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="teal">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>(function(){try{var t=localStorage.getItem('theme')||'teal';document.documentElement.setAttribute('data-theme',t);}catch(e){document.documentElement.setAttribute('data-theme','teal');}})();</script>
+    <title>Dự án cá nhân | Dr. Dương</title>
+    <meta name="description" content="Các dự án cá nhân của Dr. Dương, gồm CNews — tin tức và trạng thái AWS, Google Cloud và Azure.">
+    <link rel="canonical" href="https://bacsiduong.com/du-an/">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <style>
+        :root,
+        [data-theme="teal"] {
+            --primary-color: #006D77;
+            --primary-rgb: 0, 109, 119;
+            --text-color: #2D3436;
+            --light-bg: #FFFAF5;
+            --dark-bg: #264653;
+            --cta-color: #E76F51;
+            --accent-gold: #E9C46A;
+            --body-gradient: linear-gradient(180deg, #FFFAF5 0%, #F0F4F8 100%);
+        }
+        [data-theme="rose"] {
+            --primary-color: #C45B7C;
+            --primary-rgb: 196, 91, 124;
+            --text-color: #4A2C3A;
+            --light-bg: #FFF7F5;
+            --dark-bg: #3A2029;
+            --cta-color: #C45B7C;
+            --accent-gold: #E8B86D;
+            --body-gradient: linear-gradient(180deg, #FFF7F5 0%, #FBEEF0 100%);
+        }
+        [data-theme="lavender"] {
+            --primary-color: #8B6FB0;
+            --primary-rgb: 139, 111, 176;
+            --text-color: #3D2B4F;
+            --light-bg: #FAF7FC;
+            --dark-bg: #2E2140;
+            --cta-color: #8B6FB0;
+            --accent-gold: #E0A4B8;
+            --body-gradient: linear-gradient(180deg, #FAF7FC 0%, #F3ECF8 100%);
+        }
+        [data-theme="nude"] {
+            --primary-color: #C67B5C;
+            --primary-rgb: 198, 123, 92;
+            --text-color: #4A3A33;
+            --light-bg: #FBF6F0;
+            --dark-bg: #3B2D26;
+            --cta-color: #C67B5C;
+            --accent-gold: #D4A373;
+            --body-gradient: linear-gradient(180deg, #FBF6F0 0%, #F4EADF 100%);
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            color: var(--text-color);
+            background: var(--body-gradient);
+            min-height: 100vh;
+            line-height: 1.8;
+        }
+        h1, h2, h3 { color: var(--primary-color); font-weight: 700; }
+        .navbar {
+            background: rgba(255, 255, 255, 0.95) !important;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.03);
+            padding: 15px 0;
+        }
+        .navbar-brand {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-color) !important;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .lang-btn {
+            background: #fff;
+            border: 2px solid var(--primary-color);
+            color: var(--primary-color);
+            font-weight: 700;
+            min-height: 44px;
+            min-width: 44px;
+        }
+        .lang-btn:hover,
+        .lang-btn.active {
+            background: var(--primary-color);
+            color: #fff;
+        }
+        .home-link {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 500;
+            min-height: 44px;
+            display: inline-flex;
+            align-items: center;
+        }
+        .page-wrap { padding: 110px 0 60px; }
+        .project-card {
+            background: #fff;
+            border-radius: 15px;
+            padding: 28px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.05);
+            height: 100%;
+        }
+        .project-card a.project-link {
+            color: var(--cta-color);
+            font-weight: 500;
+            text-decoration: none;
+        }
+        .project-card a.project-link:hover { text-decoration: underline; }
+        .disclaimer {
+            background: #fff;
+            border-radius: 15px;
+            padding: 24px 28px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.05);
+            margin-top: 2.5rem;
+        }
+        .disclaimer h2 { font-size: 1.15rem; margin-bottom: 0.75rem; }
+        .disclaimer p { margin-bottom: 0.75rem; font-size: 0.95rem; }
+        .disclaimer p:last-child { margin-bottom: 0; }
+        footer {
+            background: var(--dark-bg);
+            color: #fff;
+            padding: 30px 0;
+            text-align: center;
+        }
+        footer a { color: #fff; opacity: 0.85; text-decoration: none; }
+        footer a:hover { color: var(--accent-gold); opacity: 1; }
+        a:focus-visible,
+        button:focus-visible {
+            outline: 3px solid var(--cta-color);
+            outline-offset: 2px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="/">Dr. Dương</a>
+            <div class="ms-auto d-flex align-items-center gap-2">
+                <a class="home-link me-2" href="/" data-lang-key="back_home">Về trang chủ</a>
+                <button type="button" onclick="switchLanguage('vi')" class="btn btn-sm lang-btn" id="lang-vi">VI</button>
+                <button type="button" onclick="switchLanguage('en')" class="btn btn-sm lang-btn" id="lang-en">EN</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="page-wrap">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h1 data-lang-key="page_title">Dự án cá nhân</h1>
+                <p class="mb-0" data-lang-key="page_intro">Một số dự án mình đang làm ngoài công việc khám chữa.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <article class="project-card">
+                        <h2>CNews</h2>
+                        <p data-lang-key="cnews_desc">Thu thập tin tức, bản đồ dịch vụ và trạng thái của AWS, Google Cloud và Azure, kèm tóm tắt ngắn bằng tiếng Anh và tiếng Việt.</p>
+                        <a class="project-link" href="/cnews/" data-lang-key="cnews_link">Mở CNews <i class="fas fa-arrow-right"></i></a>
+                    </article>
+                </div>
+            </div>
+            <aside class="disclaimer" aria-labelledby="disclaimer-title">
+                <h2 id="disclaimer-title" data-lang-key="disclaimer_title">Loại trừ trách nhiệm</h2>
+                <p data-lang-key="disclaimer_p1">Các dự án trên trang này là dự án cá nhân, tách biệt với hoạt động khám chữa bệnh của phòng khám. Chúng không phải dịch vụ y khoa, không thay thế tư vấn chuyên môn, và không đại diện cho bất kỳ tổ chức, doanh nghiệp hay nhà cung cấp nào.</p>
+                <p data-lang-key="disclaimer_p2">Thông tin trên các dự án mang tính tham khảo, có thể được tổng hợp từ nguồn công khai hoặc tạo bằng công cụ tự động. Nội dung có thể thiếu, chậm, chưa chính xác hoặc thay đổi mà không báo trước. Tên tổ chức, sản phẩm và thương hiệu được nhắc đến thuộc về chủ sở hữu tương ứng. Các dự án không liên kết, không được bảo trợ và không đại diện cho các bên đó.</p>
+                <p data-lang-key="disclaimer_p3">Bạn tự chịu trách nhiệm khi sử dụng các dự án và khi đưa ra quyết định dựa trên thông tin tại đó. Dr. Dương không bảo đảm tính đầy đủ, kịp thời, chính xác hay liên tục của các dự án, và không chịu trách nhiệm với thiệt hại phát sinh từ việc sử dụng hoặc không sử dụng được chúng.</p>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p class="mb-2"><a href="/" data-lang-key="back_home">Về trang chủ</a></p>
+            <p class="mb-0">&copy; 2026 Dr. Dương.</p>
+        </div>
+    </footer>
+
+    <script>
+        const translations = {
+            en: {
+                back_home: "Back to homepage",
+                page_title: "Personal projects",
+                page_intro: "A few projects I work on outside the clinic.",
+                cnews_desc: "News, service map and status of AWS, Google Cloud and Azure, with short summaries in English and Vietnamese.",
+                cnews_link: 'Open CNews <i class="fas fa-arrow-right"></i>',
+                disclaimer_title: "Disclaimer",
+                disclaimer_p1: "The projects on this page are personal projects, separate from the clinic’s medical practice. They are not medical services, do not replace professional advice, and do not represent any organization, company, or vendor.",
+                disclaimer_p2: "Information in these projects is for reference only. It may be compiled from public sources or generated with automated tools, and it may be incomplete, delayed, inaccurate, or changed without notice. Organization, product, and brand names mentioned belong to their respective owners. These projects are not affiliated with, endorsed by, or representative of those parties.",
+                disclaimer_p3: "You are responsible for your use of these projects and for any decision based on their content. Dr. Dương does not warrant that the projects are complete, timely, accurate, or continuously available, and is not liable for any loss arising from their use or unavailability."
+            },
+            vi: {
+                back_home: "Về trang chủ",
+                page_title: "Dự án cá nhân",
+                page_intro: "Một số dự án mình đang làm ngoài công việc khám chữa.",
+                cnews_desc: "Thu thập tin tức, bản đồ dịch vụ và trạng thái của AWS, Google Cloud và Azure, kèm tóm tắt ngắn bằng tiếng Anh và tiếng Việt.",
+                cnews_link: 'Mở CNews <i class="fas fa-arrow-right"></i>',
+                disclaimer_title: "Loại trừ trách nhiệm",
+                disclaimer_p1: "Các dự án trên trang này là dự án cá nhân, tách biệt với hoạt động khám chữa bệnh của phòng khám. Chúng không phải dịch vụ y khoa, không thay thế tư vấn chuyên môn, và không đại diện cho bất kỳ tổ chức, doanh nghiệp hay nhà cung cấp nào.",
+                disclaimer_p2: "Thông tin trên các dự án mang tính tham khảo, có thể được tổng hợp từ nguồn công khai hoặc tạo bằng công cụ tự động. Nội dung có thể thiếu, chậm, chưa chính xác hoặc thay đổi mà không báo trước. Tên tổ chức, sản phẩm và thương hiệu được nhắc đến thuộc về chủ sở hữu tương ứng. Các dự án không liên kết, không được bảo trợ và không đại diện cho các bên đó.",
+                disclaimer_p3: "Bạn tự chịu trách nhiệm khi sử dụng các dự án và khi đưa ra quyết định dựa trên thông tin tại đó. Dr. Dương không bảo đảm tính đầy đủ, kịp thời, chính xác hay liên tục của các dự án, và không chịu trách nhiệm với thiệt hại phát sinh từ việc sử dụng hoặc không sử dụng được chúng."
+            }
+        };
+        const setLanguage = (lang) => {
+            document.documentElement.lang = lang;
+            document.querySelectorAll('[data-lang-key]').forEach((element) => {
+                const key = element.getAttribute('data-lang-key');
+                if (translations[lang] && translations[lang][key]) {
+                    element.innerHTML = translations[lang][key];
+                }
+            });
+            document.getElementById('lang-vi').classList.toggle('active', lang === 'vi');
+            document.getElementById('lang-en').classList.toggle('active', lang === 'en');
+            document.title = lang === 'vi' ? 'Dự án cá nhân | Dr. Dương' : 'Personal projects | Dr. Duong';
+            localStorage.setItem('language', lang);
+        };
+        const switchLanguage = (lang) => setLanguage(lang);
+        document.addEventListener('DOMContentLoaded', () => {
+            setLanguage(localStorage.getItem('language') || 'vi');
+        });
+    </script>
+</body>
+</html>
